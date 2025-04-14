@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morabaraba AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <aside class="panel">
+      <h1>Morabaraba AI</h1>
+      <p id="status" class="status">Player 1 turn</p>
+      <div class="scores">
+        <div><span class="dot p1"></span>Player 1: <strong id="scoreP1">0</strong></div>
+        <div><span class="dot p2"></span>Player 2: <strong id="scoreP2">0</strong></div>
+      </div>
+      <label>
+        Mode
+        <select id="modeSelect">
+          <option value="ai">vs AI (Alpha-Beta)</option>
+          <option value="2p">Two Players</option>
+        </select>
+      </label>
+      <label>
+        AI Depth
+        <select id="depthSelect">
+          <option value="2">Easy (depth 2)</option>
+          <option value="3" selected>Medium (depth 3)</option>
+          <option value="4">Hard (depth 4)</option>
+        </select>
+      </label>
+      <p id="stats" class="stats"></p>
+      <button id="resetBtn">New Game</button>
+    </aside>
+    <svg id="board" viewBox="0 0 800 800" aria-label="Morabaraba board"></svg>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
