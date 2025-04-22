@@ -24,6 +24,16 @@ morabaraba --benchmark --depth 2
 morabaraba --benchmark --depth 3
 ```
 
+## Web Edition
+
+A standalone vanilla JS/SVG version lives in `web/`:
+
+```bash
+python3 -m http.server 8080 --directory web
+```
+
+Open `http://127.0.0.1:8080`.
+
 ## Tests
 
 ```bash

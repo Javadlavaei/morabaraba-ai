@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "morabaraba-ai"
-version = "1.0.0"
+version = "1.1.0"
 description = "Morabaraba board game with Minimax and Alpha-Beta pruning AI in Python and JavaScript"
 readme = "README.md"
 license = "MIT"
