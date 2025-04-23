@@ -116,10 +116,13 @@ class MorabarabaBoard:
 
         new_mills: list[tuple[str, str, str]] = []
         for mill in MILLS:
-            if node in mill and mill not in self.completed_mills:
-                if all(self.state[pos] == player for pos in mill):
-                    self.completed_mills[mill] = player
-                    new_mills.append(mill)
+            if (
+                node in mill
+                and mill not in self.completed_mills
+                and all(self.state[pos] == player for pos in mill)
+            ):
+                self.completed_mills[mill] = player
+                new_mills.append(mill)
 
         self.current_player = PLAYER_2 if player == PLAYER_1 else PLAYER_1
         return MoveRecord(node=node, player=player, new_mills=tuple(new_mills))
